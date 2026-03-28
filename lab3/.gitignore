@@ -1,0 +1,21 @@
+# Системні файли
+.DS_Store
+Thumbs.db
+
+# Кеш та налаштування IDE
+.idea/
+.vscode/
+*.swp
+*.ipynb_checkpoints
+
+# Python (кеш та віртуальні середовища)
+__pycache__/
+*.pyc
+venv/
+env/
+
+# Дані (якщо вони великі або генеруються динамічно)
+*.csv
+*.txt
+*.json
+!requirements.txt
